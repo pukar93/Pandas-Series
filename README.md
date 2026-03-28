@@ -1,4 +1,4 @@
-# Pandas Series - Data Analysis with Python
+# Pandas Series -  with Python
 
 This repository contains my complete learning and practice work on Pandas Series using Python. It covers fundamental to intermediate concepts of data manipulation and analysis using the Pandas library.
 
